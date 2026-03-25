@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Empreinte Tech - Formation Informatique</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <nav>
+    <a href="#accueil" class="nav-logo">
+      <div class="nav-logo-img">
+        <img src="logo.jpeg" alt="Empreinte Tech">
+      </div>
+      <div class="nav-logo-text">
+        <span class="nav-brand">Empreinte Tech</span>
+        <span class="nav-tagline">Formation Informatique</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#formations">Formations</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+  </nav>
+
+  <section id="accueil" class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-badge-top"><i class="fas fa-graduation-cap"></i> Institution de Formation IT</div>
+        <h1>Formez-vous aux<br><span>métiers du numérique</span></h1>
+        <p>Cisco CCNA · IP Téléphonie · Maintenance · Cybersécurité<br>Des formations certifiantes à Kinshasa, RDC</p>
+        <div class="hero-btns">
+          <a href="#formations" class="btn-hero"><i class="fas fa-book-open"></i> Nos formations</a>
+          <a href="#contact" class="btn-hero-outline"><i class="fas fa-phone"></i> Nous contacter</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item"><i class="fas fa-users"></i><span>500+ étudiants</span></div>
+          <div class="trust-item"><i class="fas fa-certificate"></i><span>Certifications reconnues</span></div>
+          <div class="trust-item"><i class="fas fa-star"></i><span>95% satisfaction</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-logo-frame">
+          <div class="hero-logo-glow"></div>
+          <div class="hero-logo-circle">
+            <img src="logo.jpeg" alt="Empreinte Tech" class="hero-logo">
+          </div>
+          <div class="hero-logo-orbit orbit1"></div>
+          <div class="hero-logo-orbit orbit2"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="formations" class="formations">
+    <h2 class="section-title">Nos Formations</h2>
+    <p class="section-sub">Des certifications reconnues mondialement</p>
+    <div class="cards">
+
+      <a href="#contact" class="card">
+        <div class="card-icon"><i class="fas fa-network-wired"></i></div>
+        <h3>Cisco CCNA</h3>
+        <p>Maîtrisez les réseaux informatiques avec la certification Cisco CCNA.</p>
+        <ul>
+          <li>Fondamentaux des réseaux</li>
+          <li>Configuration routeurs & switches</li>
+          <li>Protocoles TCP/IP, OSPF, EIGRP</li>
+          <li>Préparation à l'examen CCNA</li>
+        </ul>
+      </a>
+
+      <a href="#contact" class="card">
+        <div class="card-icon"><i class="fas fa-phone-volume"></i></div>
+        <h3>IP Téléphonie</h3>
+        <p>Déployez et gérez des systèmes de téléphonie sur IP (VoIP) en entreprise.</p>
+        <ul>
+          <li>Protocoles SIP & H.323</li>
+          <li>Configuration Cisco CallManager</li>
+          <li>Installation de PABX IP</li>
+          <li>Qualité de service (QoS)</li>
+        </ul>
+      </a>
+
+      <a href="#contact" class="card">
+        <div class="card-icon"><i class="fas fa-tools"></i></div>
+        <h3>Maintenance Informatique</h3>
+        <p>Diagnostiquez et réparez les pannes matérielles et logicielles.</p>
+        <ul>
+          <li>Assemblage & désassemblage PC</li>
+          <li>Diagnostic des pannes hardware</li>
+          <li>Installation OS & logiciels</li>
+          <li>Maintenance préventive & curative</li>
+        </ul>
+      </a>
+
+      <a href="#contact" class="card">
+        <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+        <h3>Cybersécurité</h3>
+        <p>Protégez les systèmes et réseaux contre les menaces informatiques.</p>
+        <ul>
+          <li>Sécurité des réseaux</li>
+          <li>Pare-feu & VPN</li>
+          <li>Détection d'intrusions</li>
+          <li>Bonnes pratiques de sécurité</li>
+        </ul>
+      </a>
+
+      <a href="#contact" class="card">
+        <div class="card-icon"><i class="fas fa-desktop"></i></div>
+        <h3>Bureautique & Office</h3>
+        <p>Maîtrisez les outils Microsoft Office pour une productivité maximale.</p>
+        <ul>
+          <li>Word, Excel, PowerPoint</li>
+          <li>Tableaux croisés dynamiques</li>
+          <li>Automatisation avec macros</li>
+          <li>Google Workspace</li>
+        </ul>
+      </a>
+
+      <a href="#contact" class="card">
+        <div class="card-icon"><i class="fas fa-server"></i></div>
+        <h3>Administration Serveur</h3>
+        <p>Installez et administrez des serveurs Windows Server et Linux.</p>
+        <ul>
+          <li>Windows Server & Active Directory</li>
+          <li>Linux Ubuntu Server</li>
+          <li>Gestion des utilisateurs</li>
+          <li>Virtualisation VMware</li>
+        </ul>
+      </a>
+
+    </div>
+  </section>
+
+  <section id="publications" class="publications">
+    <h2 class="section-title">Publications</h2>
+    <p class="section-sub">Actualités et articles de notre institution</p>
+    <div class="pub-cards">
+
+      <div class="pub-card">
+        <div class="pub-img">
+          <img src="bg.jpeg" alt="Maintenance Informatique">
+          <span class="pub-tag">Maintenance</span>
+        </div>
+        <div class="pub-body">
+          <span class="pub-date"><i class="fas fa-calendar"></i> 15 Novembre 2024</span>
+          <h3>Les bases de la maintenance préventive des ordinateurs</h3>
+          <p>Découvrez les bonnes pratiques pour entretenir vos équipements informatiques et éviter les pannes coûteuses.</p>
+          <a href="#contact" class="pub-link">Lire la suite <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="apropos" class="apropos">
+    <div class="apropos-content">
+      <div class="apropos-text">
+        <h2>À propos d'Empreinte Tech</h2>
+        <p>Empreinte Tech est une institution de formation spécialisée dans les technologies de l'information, basée à Kinshasa. Notre mission est de former la prochaine génération de professionnels IT en RDC.</p>
+        <p>Nos formateurs sont des experts certifiés avec une expérience terrain, garantissant une formation pratique et orientée vers l'emploi.</p>
+        <div class="stats">
+          <div class="stat"><span>500+</span><p>Étudiants formés</p></div>
+          <div class="stat"><span>6+</span><p>Formations disponibles</p></div>
+          <div class="stat"><span>95%</span><p>Taux de satisfaction</p></div>
+        </div>
+      </div>
+      <div class="apropos-img">
+        <img src="logo.jpeg" alt="Empreinte Tech">
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title">Contactez-nous</h2>
+    <p class="section-sub">Nous sommes disponibles pour répondre à vos questions</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <h4>Adresse</h4>
+            <p>Avenue Kwango, Immeuble Le 130<br>5ème Niveau - Kinshasa</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fab fa-whatsapp"></i>
+          <div>
+            <h4>WhatsApp</h4>
+            <p><a href="https://wa.me/243899553074">+243 899 553 074</a></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <h4>Email</h4>
+            <p><a href="mailto:contact@empreintetech.com">contact@empreintetech.com</a></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-clock"></i>
+          <div>
+            <h4>Horaires</h4>
+            <p>Lundi - Samedi : 8h00 - 18h00</p>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Votre nom" required>
+        <input type="email" placeholder="Votre email" required>
+        <select>
+          <option value="">-- Choisir une formation --</option>
+          <option>Cisco CCNA</option>
+          <option>IP Téléphonie</option>
+          <option>Maintenance Informatique</option>
+          <option>Cybersécurité</option>
+          <option>Bureautique & Office</option>
+          <option>Administration Serveur</option>
+        </select>
+        <textarea placeholder="Votre message" rows="4" required></textarea>
+        <button type="submit">Envoyer <i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2024 Empreinte Tech. Tous droits réservés. | Kinshasa, RDC</p>
+  </footer>
+
+  <a href="https://wa.me/243899553074" class="whatsapp-btn" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
